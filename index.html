@@ -63,6 +63,7 @@
             <pre><code>a = 10
 b = 5
 c = a + b</code></pre>
+            <p>Neste exemplo, a variável "c" receberá o resultado da adição de "a" e "b", que é 15.</p>
           </body>
         </html>
       </article>
@@ -81,11 +82,35 @@ else:
       <body>
         <html>
           <header>
-            <h5>Loops no Python</h5>
-            <img src="c:\Users\luiz henrique\Pictures\WhatsApp Image 2026-12-15 at 10.35.05.jpeg" alt="Imagem de loops no Python" width="500" height="230">
+            <h1>Comparação de Valores no Python</h1>
+            <img src="c:\Users\luiz henrique\Pictures\Sem título.png" alt="Imagem de comparação de valores no Python" width="500" height="200">
           </header>
-          <p>Loops no Python são usados para repetir um bloco de código várias vezes. Existem dois tipos principais de loops: "for" e "while". O loop "for" é usado para iterar sobre uma sequência (como uma lista, tupla ou string), enquanto o loop "while" continua a executar enquanto uma condição for verdadeira.</p>
-          <p>Exemplo de uso do loop "for":</p>
+          <p>A comparação de valores no Python é feita usando operadores de comparação, que permitem comparar dois valores e retornar um resultado booleano (True ou False). Esses operadores são essenciais para tomar decisões em programas e controlar o fluxo de execução com base em condições.</p>
+          <p>Exemplos de operadores de comparação:</p>
+          <ul>
+            <li>Igual a: ==</li>
+            <li>Diferente de: !=</li>
+            <li>Maior que: ></li>
+            <li>Menor que: <</li>
+            <li>Maior ou igual a: >=</li>
+            <li>Menor ou igual a: <=</li>
+          </ul>
+          <p>Exemplo de uso:</p>
+          <pre><code>a = 5
+b = 10
+print(a == b)  # False
+print(a != b)  # True
+print(a > b)   # False
+print(a < b)   # True
+print(a >= b)  # False
+print(a <= b)  # True</code></pre>
+          <p>Neste exemplo, os operadores de comparação são usados para comparar os valores das variáveis "a" e "b", retornando resultados booleanos que indicam se as comparações são verdadeiras ou falsas.</p>
+        </html>
+          <h5>Loops no Python</h5>
+          <img src="c:\Users\luiz henrique\Pictures\WhatsApp Image 2026-12-15 at 10.35.05.jpeg" alt="Imagem de loops no Python" width="500" height="230">
+        </header>
+        <p>Loops no Python são usados para repetir um bloco de código várias vezes. Existem dois tipos principais de loops: "for" e "while". O loop "for" é usado para iterar sobre uma sequência (como uma lista, tupla ou string), enquanto o loop "while" continua a executar enquanto uma condição for verdadeira.</p>
+        <p>Exemplo de uso do loop "for":</p>
           <pre><code>frutas = ["maçã", "banana", "laranja"]
 for fruta in frutas:
     print(fruta)</code></pre>
@@ -100,9 +125,10 @@ while contador < 5:
           <pre><code>for i in range(1,6):
     print(i * 2)</code></pre>
           <p>Este loop "for" imprime os números pares de 2 a 10, multiplicando cada número gerado pelo range() por 2.</p>
-        <body>
-          <html>
-            <header>
+        </html>
+          </body>
+            <html>
+             <header>
               <h6>Tuplas e listas no Python</h6>
               <img src="c:\Users\luiz henrique\Pictures\WhatsApp Image 2026-12-19 at 13.33.41.jpeg" alt="Imagem de tuplas ou listas no Python" width="500" height="360">
             </header>
@@ -136,4 +162,21 @@ print(pessoa["Estado"])  # Imprime o estado da pessoa</pre></code>
     <html>
       <header>
         <h1>Set no python</h1>
-        <img src="
+        <img src="c:\Users\luiz henrique\Pictures\WhatsApp Image 2026-12-23 at 10.39.46.jpeg" alt="Set" width="450" height="300">
+      </header>
+      <p>Um set no python é uma coleção não ordenada de elementos únicos. Ele é útil quando você deseja armazenar valores distintos e realizar operações de conjunto, como união, interseção e diferença. Sets são mutáveis, o que significa que você pode adicionar ou remover elementos após a criação.</p>
+      <p>Exemplo de set:</p>
+      <pre><code>meu_set = {1, 2, 3, 4, 5}</code></pre>
+      <p>Exemplo de operações com sets:</p>
+      <pre><code>set_a = {1, 2, 3}
+set_b = {3, 4, 5}</code></pre>
+      <p>União: <code>set_a.union(set_b)  # Resultado: {1, 2, 3, 4, 5}</code></p>
+      <p>Interseção: <code>set_a.intersection(set_b)  # Resultado: {3}</code></p>
+      <p>Diferença: <code>set_a.difference(set_b)  # Resultado: {1, 2}</code></p>
+      <p>Exemplo de adição e remoção em um set:</p>
+      <pre><code>meu_set.add(6)  # Adiciona o elemento 6 ao set
+meu_set.remove(2)  # Remove o elemento 2 do set</code></pre><p>Explicação:</p>
+<p>O set como visto acima é uma estrutura de dados que armazena elementos únicos e não ordenados, sendo útil para realizar operações de conjunto.</p>
+    </html>
+   </body>
+  </article>
