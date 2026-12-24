@@ -179,4 +179,25 @@ meu_set.remove(2)  # Remove o elemento 2 do set</code></pre><p>Explicação:</p>
 <p>O set como visto acima é uma estrutura de dados que armazena elementos únicos e não ordenados, sendo útil para realizar operações de conjunto.</p>
     </html>
    </body>
-  </article>
+    <body>
+      <header>
+        <h1>Funções no Python</h1>
+        <img src="c:\Users\luiz henrique\Pictures\WhatsApp Image 2026-12-24 at 18.21.43.jpeg " alt="Funções" width="500" height="250">
+      </header>
+      <p>Funções no Python são blocos de código reutilizáveis que realizam uma tarefa específica. Elas permitem organizar o código, melhorar a legibilidade e facilitar a manutenção. Funções podem receber argumentos (entradas) e retornar valores (saídas).</p>
+      <p>Exemplo de função:</p>
+      <pre><code>def saudacao(nome):
+    return f"Olá, {nome}!"</code></pre>
+      <p>Exemplo de uso da função:</p>
+      <pre><code>mensagem = saudacao("Luiz")<print(mensagem)  # Imprime: Olá, Luiz!</code></pre>
+      <p>Funções podem ser definidas usando a palavra-chave "def", seguida pelo nome da função, parênteses para os argumentos e dois pontos. O corpo da função é indentado e contém o código que será executado quando a função for chamada.</p>
+      <p>Além disso, funções podem ter valores padrão para argumentos, permitindo que sejam chamadas com menos parâmetros do que o definido. Por exemplo:</p>
+      <pre><code>def saudacao(nome="Visitante"):
+    return f"Olá, {nome}!"</code></pre>
+      <p>Agora, se chamarmos a função sem argumentos, ela usará o valor padrão:</p>
+      <pre><code>mensagem = saudacao()  # Imprime: Olá, Visitante!</code></pre>
+      <p>Funções também podem ser aninhadas, ou seja, definidas dentro de outras funções, e podem acessar variáveis do escopo externo. Além disso, Python suporta funções lambda, que são funções anônimas de uma única linha.</p>
+      <p>Exemplo de função lambda:</p>
+      <pre><code>quadrado = lambda x: x ** 2</code></pre>
+      <p>Agora, podemos usar a função lambda para calcular o quadrado de um número:</p>
+      <pre><code>resultado = quadrado(5)  # Imprime: 25</code></pre>
