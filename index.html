@@ -189,7 +189,8 @@ meu_set.remove(2)  # Remove o elemento 2 do set</code></pre><p>Explicação:</p>
       <pre><code>def saudacao(nome):
     return f"Olá, {nome}!"</code></pre>
       <p>Exemplo de uso da função:</p>
-      <pre><code>mensagem = saudacao("Luiz")<print(mensagem)  # Imprime: Olá, Luiz!</code></pre>
+      <pre><code>mensagem = saudacao("Luiz")
+print(mensagem)  # Imprime: Olá, Luiz!</code></pre>
       <p>Funções podem ser definidas usando a palavra-chave "def", seguida pelo nome da função, parênteses para os argumentos e dois pontos. O corpo da função é indentado e contém o código que será executado quando a função for chamada.</p>
       <p>Além disso, funções podem ter valores padrão para argumentos, permitindo que sejam chamadas com menos parâmetros do que o definido. Por exemplo:</p>
       <pre><code>def saudacao(nome="Visitante"):
@@ -200,4 +201,29 @@ meu_set.remove(2)  # Remove o elemento 2 do set</code></pre><p>Explicação:</p>
       <p>Exemplo de função lambda:</p>
       <pre><code>quadrado = lambda x: x ** 2</code></pre>
       <p>Agora, podemos usar a função lambda para calcular o quadrado de um número:</p>
-      <pre><code>resultado = quadrado(5)  # Imprime: 25</code></pre>
+      <pre><code>resultado = quadrado(5)  # Imprime: 25</code></pre><p>E para finalizar, temos valores de retorno para diferentes cenários.</p>
+      <p>Exemplo:</p>
+      <p>def somar(a, b):</p>
+      <pre><code>    return a + b</code></pre><pre><code>resultado = somar(3, 4)  # Imprime: 7</code></pre>
+      <p>Funções podem ter múltiplos retornos, mas apenas um será executado dependendo da lógica do código.</p>
+      <h1>Variáveis locais e globais</h1>
+      <img src="c:\Users\luiz henrique\Pictures\Variaveis.png" alt="Variáveis locais e globais" width="500" height="250">
+      <p>Variáveis locais e globais são conceitos importantes em Python que determinam o escopo e a visibilidade das variáveis em um programa. Variáveis globais são definidas fora de qualquer função e podem ser acessadas de qualquer parte do código, enquanto variáveis locais são definidas dentro de uma função e só podem ser acessadas dentro dessa função.</p>
+      <p>Exemplo de variável global:</p>
+      <pre><code>contador = 0  # Variável global</code></pre>
+      <p>Exemplo de variável local:</p>
+      <pre><code>def incrementar():
+    contador = 1  # Variável local
+    return contador</code></pre>
+      <p>Para modificar uma variável global dentro de uma função, você pode usar a palavra-chave "global". Por exemplo:</p>
+      <pre><code>contador = 0  # Variável global</code></pre>
+      <pre><code>def incrementar():
+    global contador
+    contador += 1
+    return contador</code></pre>
+      <p>Agora, ao chamar a função "incrementar()", a variável global "contador" será modificada.</p>
+      <p>Para finalizar, com variáveis vamos fazer um exemplo prático de programa para calcular a metade de um número:</p>
+      <pre><code>def metade(x):
+    return x / 2</code></pre>
+      <pre><code>resultado = metade(10)  # Imprime: 5.0</code></pre>
+      <p>Neste exemplo, a função "metade" recebe um número como argumento e retorna a metade desse número.</p>
