@@ -222,8 +222,28 @@ print(mensagem)  # Imprime: Olá, Luiz!</code></pre>
     contador += 1
     return contador</code></pre>
       <p>Agora, ao chamar a função "incrementar()", a variável global "contador" será modificada.</p>
-      <p>Para finalizar, com variáveis vamos fazer um exemplo prático de programa para calcular a metade de um número:</p>
-      <pre><code>def metade(x):
-    return x / 2</code></pre>
-      <pre><code>resultado = metade(10)  # Imprime: 5.0</code></pre>
-      <p>Neste exemplo, a função "metade" recebe um número como argumento e retorna a metade desse número.</p>
+      <html>
+        <header>
+          <h1>Documentação do Funções</h1>
+          <img src="c:\Users\luiz henrique\Pictures\documento de funções.png" alt="Documentação de funções" width="500" height="250">
+        </header>
+        <p>Documento de funções em Python e uma boa prática para organizar e reutilizar código que pode ser chamado em diferentes partes do programa.</p>
+        <p>Exemplo de documentação de função:</p>
+        <pre><code>def somar(a, b):
+    \"\"\"Soma dois números e retorna o resultado.\"\"\"
+    return a + b</code></pre>
+        <p>Para acessar a documentação de uma função, você pode usar a função "help()". Por exemplo:</p>
+        <pre><code>help(somar)</code></pre>
+        <p>Isso exibirá a documentação da função "somar", incluindo a descrição e os parâmetros esperados.</p>
+        <p>mais se quiser calcular a área de um retângulo pode usar a função Args e Returns por exemplo:</p>
+        <pre><code>def calcular_area_retangulo(base, altura):
+    \"\"\"Calcula a área de um retângulo e retorna o resultado.\"\"\"
+    return base * altura</code></pre>
+        <p>Exemplo de uso da função:</p>
+        <pre><code>area = calcular_area_retangulo(5, 10)
+print(area)  # Imprime: 50</code></pre><p>Temos para finalizar com funções um projeto de calculadora por exemplo:</p><pre><code>def soma_variavel(* numeros):
+    total = 0
+    for n in numeros:
+        total += n
+    return total</code></pre><p>Esse exemplo mostra a possibilidade de usar argumentos variáveis em funções de forma estruturada e pratica.</p>
+      </html>
